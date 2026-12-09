@@ -21,3 +21,4 @@
 | KB-0036 | BitLocker recovery after Secure Boot certificate update (one-time prompt or recovery loop) |
 | KB-0038 | Teams status stuck on Out of Office (or Away, Offline, In a meeting) |
 | KB-0054 | Windows not starting after update (PxHlpa64.sys boot loop / Automatic Repair) |
+| KB-0055 | "Your device ran into a problem and couldn't be repaired" / "Couldn't connect to the network" (quick machine recovery, SrtTrail.txt) |
